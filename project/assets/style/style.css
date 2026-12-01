@@ -1,0 +1,42 @@
+section {
+    min-height: 82vh;
+}
+
+@keyframes titles {
+    0% {
+        font-size: 0.7em;
+    }
+    100% {
+        font-size: clamp(2.2rem, calc(1.575rem + 3.9vw), 4rem);
+    }
+}
+
+h3 {
+    min-height: 80px;
+    animation: titles 0.5s linear 1;
+}
+
+div.service {
+    display: none;
+}
+
+input#service:checked + label ~ div.service {
+    display: block;
+}
+
+.nav-pills .nav-link {
+    color: #198754;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #198754;
+    color: #fff;
+}
+
+@media (max-width: 767.98px) {
+    section .w-50,
+    #v-pills-tab,
+    #v-pills-tabContent {
+        width: 100% !important;
+    }
+}
